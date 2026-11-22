@@ -30,7 +30,7 @@ registos, consultas, marcações, vacinas, doenças e medicação. A aplicação
  
 ## Parâmetros importantes
  
-- Linguagem: Python 3.10 ou superior.
+- Linguagem: Python 3.10.
 - Interface: apenas consola de texto (o enunciado não permite bibliotecas gráficas nem web).
 - Base de dados: SQLite (`veterinario.db`), criada automaticamente.
 - Dependência externa: `reportlab` (só para exportar fichas em PDF).
